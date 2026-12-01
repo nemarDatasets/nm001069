@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "JingYue": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.15908",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-026-10573-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001069",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001069",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "subject",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "fNIRS hyperscanning recordings from same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. Prefrontal hemodynamic activity was recorded with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz). This BIDS-NIRS derivative converts the single deposited HbO time series per participant (70 control and 70 frustration recordings from 35 dyads per condition) into SNIRF format.",
+  "methods_description": "Prefrontal fNIRS hyperscanning with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a keypress competition task following a frustration or control task. Upstream preprocessed HbO columns were converted from MATLAB .mat files to one SNIRF file per participant, with values unchanged.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "interpersonal neural synchronization"
+    },
+    {
+      "term": "frustration"
+    },
+    {
+      "term": "competition"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    }
+  ],
+  "source_hash": "3a5614f9159fddac6c94f28d444d4f209453d7bd99eb5b3ff75b18f2580c0ebf"
+}
