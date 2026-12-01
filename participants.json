@@ -1,0 +1,11 @@
+{
+  "condition": {
+    "Description": "Upstream folder: CC = control condition, FC = frustration condition (paper definitions)"
+  },
+  "dyad": {
+    "Description": "Upstream folder and file stem (pairN or 2pairN)"
+  },
+  "dyad_member": {
+    "Description": "Upstream file suffix a or b; the release does not say which member led"
+  }
+}

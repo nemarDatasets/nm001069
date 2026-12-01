@@ -1,0 +1,2 @@
+name	type	source	detector	wavelength_nominal	units	status	description
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	n/a	good	single HbO column 'hbo_b' of the upstream file; which of the 22 channels it is and its unit are not stated

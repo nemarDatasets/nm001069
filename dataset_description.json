@@ -1,0 +1,32 @@
+{
+  "Name": "subject",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "JingYue"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.57760/sciencedb.15908",
+      "DOI": "doi:10.57760/sciencedb.15908"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s42003-026-10573-6"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "Per participant, one preprocessed HbO time series as published in competition/data/<CC|FC>/<pair>-<a|b>.mat (variable hbo_a or hbo_b). The paper describes OD conversion, channel rejection/interpolation, PCA spatial filtering, CBSI and modified Beer-Lambert conversion; the release does not say which of these were applied to the deposited column."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 3 (claude-fnirs-intake5)",
+      "Description": "Format conversion of each upstream .mat column to one SNIRF file per participant; values unchanged; time axis from the 13.3 Hz sampling rate stated in the paper."
+    }
+  ],
+  "EthicsApprovals": [
+    "Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed."
+  ]
+}
