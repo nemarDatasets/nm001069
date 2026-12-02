@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "subject",
-  "description": "This dataset is a BIDS-NIRS conversion of fNIRS hyperscanning recordings from same-gender stranger dyads performing a keypress competition task. The task followed either a frustration (FC) or a control (CC) task. It holds 140 single-participant recordings (35 dyads per condition) of prefrontal hemodynamic activity, measured with a Shimadzu LIGHTNIRS system at 13.3 Hz. Each file contains a single preprocessed HbO time series converted to SNIRF.",
-  "methods_description": "Prefrontal fNIRS (22 channels per participant, Shimadzu LIGHTNIRS, 13.3 Hz) was recorded simultaneously from both members of each dyad during a keypress competition task after a frustration or control task. Upstream .mat HbO columns were converted to SNIRF with values unchanged.",
+  "title": "Frustration reduces interpersonal competition through dynamic interpersonal neural synchronization in dyads",
+  "description": "This dataset provides fNIRS hyperscanning recordings from same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. It is a BIDS-NIRS (SNIRF) conversion of a Science Data Bank release and holds 140 participant recordings (35 dyads per condition). The data support investigation of how frustration affects interpersonal competition through dynamic interpersonal neural synchronization in the prefrontal cortex.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) while dyads performed a keypress competition task after a frustration or control task. Each upstream MATLAB file contained a single preprocessed HbO column, which was converted to one SNIRF file per participant with values unchanged.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -61,5 +61,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "3ff6eb186420a1e743faae38df5d7570e9b5a6fbc6dd673e0dcd91d3075a933c"
+  "source_hash": "ab934f9da4c561f51d3fa7c7467f1f00bb2e424080a490fe6f8abe941dedf80c"
 }
