@@ -1,6 +1,6 @@
-# subject
+# Frustration reduces interpersonal competition through dynamic interpersonal neural synchronization in dyads
 
-Source: doi:10.57760/sciencedb.15908 (CC-BY-NC-4.0). Authors as listed by the source: JingYue.
+Source: doi:10.57760/sciencedb.15908 (ScienceDB record title: "subject"; CC-BY-NC-4.0). Authors as listed by the source: JingYue.
 References: https://doi.org/10.1038/s42003-026-10573-6
 
 fNIRS hyperscanning of same-gender stranger dyads (Shimadzu LIGHTNIRS, 22 prefrontal channels per participant, 13.3 Hz) during a keypress competition task after a frustration (FC) or control (CC) task. The paper's data availability statement cites this ScienceDB record.
@@ -12,7 +12,7 @@ This BIDS-NIRS conversion holds 140 recording(s) from 140 participant label(s). 
 - Each upstream file holds one HbO column only (n x 1), not the 22 recording channels described in the paper.
 - participants.tsv: condition = upstream folder (CC = control condition, FC = frustration condition, as defined in the paper); dyad = folder + file stem; dyad_member = a/b suffix.
 
-## What was changed in conversion
+## Conversion
 - MATLAB .mat columns converted to SNIRF; values unchanged.
 - Upstream MATLAB analysis scripts (competition/code) are not included; see the source record.
 
@@ -37,9 +37,9 @@ JingYue. "subject". https://doi.org/10.57760/sciencedb.15908. This deposit is a 
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-NC-4.0 (matches the source Science Data Bank record https://doi.org/10.57760/sciencedb.15908, released under Creative Commons Attribution Non Commercial 4.0 International).
 - Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed..
 
 ## At a glance
 
-- 140 participant(s); 140 SNIRF recording(s); task(s): competition; device (sidecar): Shimadzu; sampling 13.3 Hz (conversion is signal-identical; details in Conversion below).
+- 140 participant(s); 140 SNIRF recording(s); task(s): competition; device (sidecar): Shimadzu; sampling 13.3 Hz (conversion is signal-identical; details in Conversion above).
