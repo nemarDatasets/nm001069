@@ -1,7 +1,7 @@
 {
   "Name": "subject",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
   "Authors": [
@@ -10,7 +10,7 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.57760/sciencedb.15908",
-      "DOI": "doi:10.57760/sciencedb.15908"
+      "DOI": "10.57760/sciencedb.15908"
     }
   ],
   "ReferencesAndLinks": [
@@ -28,5 +28,6 @@
   ],
   "EthicsApprovals": [
     "Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite JingYue. \"subject\". https://doi.org/10.57760/sciencedb.15908, and this NEMAR deposit."
 }

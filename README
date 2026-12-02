@@ -30,3 +30,16 @@ The SNIRF files open with mne.io.read_raw_snirf as a single hbo channel.
 Ethics statement, verbatim from Liu et al. (2026) Communications Biology, doi:10.1038/s42003-026-10573-6 (PMC13677735), Methods, Participants; the paper's Data availability statement cites doi:10.57760/sciencedb.15908:
 
 > Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed.
+
+## Citation and contact
+
+JingYue. "subject". https://doi.org/10.57760/sciencedb.15908. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed..
+
+## At a glance
+
+- 140 participant(s); 140 SNIRF recording(s); task(s): competition; device (sidecar): Shimadzu; sampling 13.3 Hz (conversion is signal-identical; details in Conversion below).
