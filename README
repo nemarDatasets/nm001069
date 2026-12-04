@@ -1,7 +1,10 @@
-# Frustration reduces interpersonal competition through dynamic interpersonal neural synchronization in dyads
+# subject
 
+## What this dataset is
+
+BIDS (derivative) fNIRS dataset: subject. This deposit contains 140 participant(s); 140 SNIRF recording(s); task(s): competition. Source record: https://doi.org/10.57760/sciencedb.15908.
+Associated study: "Frustration reduces interpersonal competition through dynamic interpersonal neural synchronization in dyads" (https://doi.org/10.1038/s42003-026-10573-6).
 Source: doi:10.57760/sciencedb.15908 (ScienceDB record title: "subject"; CC-BY-NC-4.0). Authors as listed by the source: JingYue.
-References: https://doi.org/10.1038/s42003-026-10573-6
 
 fNIRS hyperscanning of same-gender stranger dyads (Shimadzu LIGHTNIRS, 22 prefrontal channels per participant, 13.3 Hz) during a keypress competition task after a frustration (FC) or control (CC) task. The paper's data availability statement cites this ScienceDB record.
 
