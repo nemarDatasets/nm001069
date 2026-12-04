@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "subject",
-  "description": "This dataset provides fNIRS hyperscanning recordings from same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. It is a BIDS-NIRS (SNIRF) conversion of a Science Data Bank release and holds 140 participant recordings (35 dyads per condition). The data support investigation of how frustration affects interpersonal competition through dynamic interpersonal neural synchronization in the prefrontal cortex.",
-  "methods_description": "Prefrontal hemodynamic activity was recorded with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) while dyads performed a keypress competition task after a frustration or control task. Each upstream MATLAB file contained a single preprocessed HbO column, which was converted to one SNIRF file per participant with values unchanged.",
+  "description": "A BIDS derivative fNIRS hyperscanning dataset of 35 same-gender stranger dyads per condition (70 CC and 70 FC recordings) performing a keypress competition task after either a frustration or a control task. Prefrontal hemodynamic activity was recorded with a Shimadzu LIGHTNIRS system at 13.3 Hz, and each participant's file holds a single preprocessed HbO time series converted to SNIRF. The data support analysis of interpersonal neural synchronization during competition.",
+  "methods_description": "Same-gender stranger dyads were recorded with fNIRS hyperscanning (Shimadzu LIGHTNIRS, 22 prefrontal channels per participant, 13.3 Hz) during a keypress competition task that followed a frustration (FC) or control (CC) task. Upstream MATLAB HbO columns were converted to one SNIRF file per participant, with values unchanged.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "interpersonal neural synchronization"
     },
     {
-      "term": "frustration"
+      "term": "competition"
     },
     {
-      "term": "competition"
+      "term": "frustration"
     },
     {
       "term": "prefrontal cortex"
@@ -59,7 +59,8 @@
   "formats": [
     ".json",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "ab934f9da4c561f51d3fa7c7467f1f00bb2e424080a490fe6f8abe941dedf80c"
+  "source_hash": "72658e0d0458782d6943f39dfe219697862b6015c1fcf4478b619331aadb80bd"
 }
