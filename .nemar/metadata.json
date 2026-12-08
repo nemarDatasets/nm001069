@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "subject",
-  "description": "A BIDS derivative fNIRS hyperscanning dataset of 35 same-gender stranger dyads per condition (70 CC and 70 FC recordings) performing a keypress competition task after either a frustration or a control task. Prefrontal hemodynamic activity was recorded with a Shimadzu LIGHTNIRS system at 13.3 Hz, and each participant's file holds a single preprocessed HbO time series converted to SNIRF. The data support analysis of interpersonal neural synchronization during competition.",
-  "methods_description": "Same-gender stranger dyads were recorded with fNIRS hyperscanning (Shimadzu LIGHTNIRS, 22 prefrontal channels per participant, 13.3 Hz) during a keypress competition task that followed a frustration (FC) or control (CC) task. Upstream MATLAB HbO columns were converted to one SNIRF file per participant, with values unchanged.",
+  "description": "A BIDS derivative fNIRS hyperscanning dataset of same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. Recordings were made with a Shimadzu LIGHTNIRS system over the prefrontal cortex at 13.3 Hz. The release contains one preprocessed HbO time series per participant for 140 participants (35 dyads per condition), converted from the original ScienceDB deposit to SNIRF.",
+  "methods_description": "Prefrontal fNIRS hyperscanning with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a keypress competition task following a frustration (FC) or control (CC) task. Each upstream .mat HbO column was converted to one SNIRF file per participant with values unchanged.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "interpersonal neural synchronization"
     },
     {
-      "term": "competition"
+      "term": "frustration"
     },
     {
-      "term": "frustration"
+      "term": "competition"
     },
     {
       "term": "prefrontal cortex"
