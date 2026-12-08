@@ -6,6 +6,21 @@
   "methods_description": "Prefrontal fNIRS hyperscanning with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a keypress competition task following a frustration (FC) or control (CC) task. Each upstream .mat HbO column was converted to one SNIRF file per participant with values unchanged.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "10.9 MB (571 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "72658e0d0458782d6943f39dfe219697862b6015c1fcf4478b619331aadb80bd",
   "authors": {
     "JingYue": {}
   },
@@ -50,17 +65,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "72658e0d0458782d6943f39dfe219697862b6015c1fcf4478b619331aadb80bd"
+  ]
 }
