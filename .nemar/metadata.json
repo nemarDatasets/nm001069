@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "subject",
+  "title": "Frustration and interpersonal competition study: single-column HbO fNIRS of competing dyads",
   "description": "A BIDS derivative fNIRS hyperscanning dataset of same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. Recordings were made with a Shimadzu LIGHTNIRS system over the prefrontal cortex at 13.3 Hz. The release contains one preprocessed HbO time series per participant for 140 participants (35 dyads per condition), converted from the original ScienceDB deposit to SNIRF.",
   "methods_description": "Prefrontal fNIRS hyperscanning with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a keypress competition task following a frustration (FC) or control (CC) task. Each upstream .mat HbO column was converted to one SNIRF file per participant with values unchanged.",
   "license": "CC-BY-NC-4.0",
