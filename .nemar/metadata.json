@@ -2,25 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frustration and interpersonal competition study: single-column HbO fNIRS of competing dyads",
-  "description": "A BIDS derivative fNIRS hyperscanning dataset of same-gender stranger dyads performing a keypress competition task after either a frustration or a control task. Recordings were made with a Shimadzu LIGHTNIRS system over the prefrontal cortex at 13.3 Hz. The release contains one preprocessed HbO time series per participant for 140 participants (35 dyads per condition), converted from the original ScienceDB deposit to SNIRF.",
-  "methods_description": "Prefrontal fNIRS hyperscanning with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a keypress competition task following a frustration (FC) or control (CC) task. Each upstream .mat HbO column was converted to one SNIRF file per participant with values unchanged.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 35 same-gender stranger dyads per condition (140 participants in total). Participants performed a keypress competition task after either a frustration task (FC) or a control task (CC). Each participant has one preprocessed HbO time series, converted to SNIRF from the original ScienceDB release. The data support research on how frustration affects interpersonal competition and interpersonal neural synchronization.",
+  "methods_description": "Prefrontal fNIRS was recorded with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) from dyads during a keypress competition task that followed a frustration or control task. The deposit holds one HbO column per participant, converted from MATLAB .mat files to SNIRF with values unchanged.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "10.9 MB (571 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "72658e0d0458782d6943f39dfe219697862b6015c1fcf4478b619331aadb80bd",
   "authors": {
     "JingYue": {}
   },
@@ -32,13 +17,13 @@
       "term": "hyperscanning"
     },
     {
-      "term": "interpersonal neural synchronization"
+      "term": "interpersonal competition"
     },
     {
       "term": "frustration"
     },
     {
-      "term": "competition"
+      "term": "interpersonal neural synchronization"
     },
     {
       "term": "prefrontal cortex"
@@ -65,5 +50,20 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "10.9 MB (571 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "52eb074c7a2adc82d7ef49b00bcd77e1441a33ac5e209282132cc86e99978e11"
 }
