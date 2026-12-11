@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frustration and interpersonal competition study: single-column HbO fNIRS of competing dyads",
-  "description": "This derivative BIDS dataset contains fNIRS hyperscanning recordings from 140 participants (35 same-gender stranger dyads per condition) performing a keypress competition task. The task followed either a frustration task (FC) or a control task (CC). Each participant has a single preprocessed HbO time-series column recorded over prefrontal cortex, converted to SNIRF from the original ScienceDB release. The data support investigation of how frustration affects interpersonal competition and interpersonal neural synchronization.",
-  "methods_description": "Shimadzu LIGHTNIRS recordings of 22 prefrontal channels per participant at 13.3 Hz during a competition task following a frustration or control task. The deposit holds one preprocessed HbO column per participant, converted from MATLAB .mat files to SNIRF with values unchanged.",
+  "description": "This derivative BIDS dataset contains fNIRS hyperscanning recordings from 140 participants (70 same-gender stranger dyads) performing a keypress competition task. The task followed either a frustration (FC) or a control (CC) task. Each participant has one preprocessed HbO time-series column, converted from the upstream MATLAB files to SNIRF with values unchanged. The data accompany a study of how frustration affects interpersonal competition and dynamic interpersonal neural synchronization.",
+  "methods_description": "Prefrontal fNIRS was recorded from dyads with a Shimadzu LIGHTNIRS system (22 channels per participant, 13.3 Hz) during a competition task that followed a frustration or control task. The deposited data are a single HbO column per participant, converted from MATLAB .mat files to SNIRF.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,6 +24,9 @@
     },
     {
       "term": "interpersonal neural synchronization"
+    },
+    {
+      "term": "dyads"
     },
     {
       "term": "prefrontal cortex"
@@ -65,5 +68,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1b5809187df6b4b44b661250ce86d3d7f3cc2b1e748d4c546f815d4132754584"
+  "source_hash": "1224d1b527d8e030b5ab12b22df2b4e359a1cdeb47160e5f0c8fc681ae685932"
 }
