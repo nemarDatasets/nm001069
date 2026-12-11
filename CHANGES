@@ -1,3 +1,6 @@
+1.0.6 2026-12-11
+  - Updated README 'Reading the files' section to document direct HDF5/snirf access and note that MNE read_raw_snirf requires >=2 chromophores on single-chromophore HbO-only SNIRF files; fixed double period in ethics note.
+
 1.0.5 2026-12-11
   - Pin exact DataCite source release Version "V1" on 10.57760/sciencedb.15908 in SourceDatasets and clarify sample-value-preserving conversion wording in README.
 

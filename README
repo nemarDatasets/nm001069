@@ -27,7 +27,7 @@ This BIDS-NIRS conversion holds 140 recording(s) from 140 participant label(s). 
 - Leader/follower roles, age and sex per participant.
 
 ## Reading the files
-The SNIRF files open with mne.io.read_raw_snirf as a single hbo channel.
+The SNIRF v1.0 HDF5 files can be read directly with `h5py` or the Python `snirf` package (`nirs/data1/dataTimeSeries` and `nirs/data1/time`, single `hbo` channel at 13.3 Hz). Note that `mne.io.read_raw_snirf` requires at least two chromophores (HbO and HbR) and raises a `ValueError` on single-chromophore HbO-only SNIRF files.
 
 ## Ethics
 Ethics statement, verbatim from Liu et al. (2026) Communications Biology, doi:10.1038/s42003-026-10573-6 (PMC13677735), Methods, Participants; the paper's Data availability statement cites doi:10.57760/sciencedb.15908:
@@ -41,7 +41,7 @@ JingYue. "subject" (upstream ScienceDB record title). https://doi.org/10.57760/s
 ## Licence and ethics status (2026-12-11)
 
 - Licence recorded for this deposit: CC-BY-NC-4.0 (matches the source Science Data Bank record https://doi.org/10.57760/sciencedb.15908, released under Creative Commons Attribution Non Commercial 4.0 International).
-- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed..
+- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed.
 
 ## At a glance
 
