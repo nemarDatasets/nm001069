@@ -36,7 +36,7 @@ Ethics statement, verbatim from Liu et al. (2026) Communications Biology, doi:10
 
 ## Citation and contact
 
-JingYue. "subject" (upstream ScienceDB record title). https://doi.org/10.57760/sciencedb.15908 (CC-BY-NC-4.0). This deposit is a signal-identical BIDS conversion of that release.
+JingYue. "subject" (upstream ScienceDB record title). https://doi.org/10.57760/sciencedb.15908 (CC-BY-NC-4.0). This deposit is a BIDS conversion (sample values unchanged) of that release.
 
 ## Licence and ethics status (2026-12-11)
 
@@ -45,4 +45,4 @@ JingYue. "subject" (upstream ScienceDB record title). https://doi.org/10.57760/s
 
 ## At a glance
 
-- 140 participant(s); 140 SNIRF recording(s); task(s): competition; device (sidecar): Shimadzu; sampling 13.3 Hz (conversion is signal-identical; details in Conversion above).
+- 140 participant(s); 140 SNIRF recording(s); task(s): competition; device (sidecar): Shimadzu; sampling 13.3 Hz (sample values unchanged from upstream .mat columns; details in Conversion above).
