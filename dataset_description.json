@@ -30,5 +30,6 @@
   "EthicsApprovals": [
     "Written informed consent was obtained from all participants prior to the experiment. The study protocol was approved by the Medical Ethics Committee of North China University of Science and Technology (No. 2023030). All ethical regulations relevant to human research participants were followed."
   ],
-  "HowToAcknowledge": "Please cite the source Science Data Bank record: JingYue. \"subject\" (upstream record title), https://doi.org/10.57760/sciencedb.15908 (CC-BY-NC-4.0), and Liu et al. (2026), Communications Biology, https://doi.org/10.1038/s42003-026-10573-6."
+  "HowToAcknowledge": "Please cite the source Science Data Bank record: JingYue. \"subject\" (upstream record title), https://doi.org/10.57760/sciencedb.15908 (CC-BY-NC-4.0), and Liu et al. (2026), Communications Biology, https://doi.org/10.1038/s42003-026-10573-6.",
+  "DatasetDOI": "10.82901/nemar.nm001069"
 }
